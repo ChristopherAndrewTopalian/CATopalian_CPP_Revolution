@@ -15,7 +15,6 @@ int main()
 
     // Standardized Exit Pattern
     std::cout << "\nPress Enter to Exit...";
-    std::cin.ignore();
     std::cin.get();
 
     return 0;
