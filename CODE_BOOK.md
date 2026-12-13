@@ -3,7 +3,7 @@
 ---
 
 <details>
-<summary><b>Section: 0001_print_and_keep_open</b></summary>
+<summary><b>Section: 001_print_and_keep_open</b></summary>
 
 
 ### `main.cpp`
@@ -18,12 +18,12 @@ int main()
     std::cout << "Hi Everyone";
 
     std::cout << "\nPress Enter to Exit";
-    std::cin.ignore();
     std::cin.get();
+    
     return 0;
 }
 
-// g++ main.cpp -std=c++20 -o our_test.exe
+// g++ main.cpp -std=c++23 -o our_test.exe
 
 /*
 Hi Everyone
@@ -45,12 +45,14 @@ Press Enter to Exit
 ---
 
 <details>
-<summary><b>Section: 0002_int</b></summary>
+<summary><b>Section: 002_int</b></summary>
 
 
 ### `main.cpp`
 
 ```cpp
+// integer_variable
+
 #include <iostream>
 
 int main()
@@ -59,15 +61,13 @@ int main()
 
     std::cout << numberOfPeople << " people are here";
 
-    // Standardized Exit Pattern
     std::cout << "\nPress Enter to Exit...";
-    std::cin.ignore();
     std::cin.get();
 
     return 0;
 }
 
-// g++ main.cpp -std=c++20 -o our_test.exe
+// g++ main.cpp -std=c++23 -o our_test.exe
 
 /*
 5 people are here
@@ -89,410 +89,7 @@ Press Enter to Exit...
 ---
 
 <details>
-<summary><b>Section: 0003_double</b></summary>
-
-
-### `main.cpp`
-
-```cpp
-// float_double
-
-#include <iostream>
-
-int main()
-{
-    double batteryVoltage = 12.5;
-
-    std::cout << "The battery voltage is " << batteryVoltage << " volts.";
-
-    // Standardized Exit Pattern
-    std::cout << "\nPress Enter to Exit...";
-    std::cin.ignore();
-    std::cin.get();
-
-    return 0;
-}
-
-// g++ main.cpp -std=c++20 -o our_test.exe
-
-/*
-The battery voltage is 12.5 volts.
-Press Enter to Exit...
-*/
-
-//----//
-
-// Dedicated to God the Father
-// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
-// https://github.com/ChristopherTopalian
-// https://github.com/ChristopherAndrewTopalian
-// https://sites.google.com/view/CollegeOfScripting
-```
-
-
-</details>
-
----
-
-<details>
-<summary><b>Section: 0005_bool</b></summary>
-
-
-### `main.cpp`
-
-```cpp
-// bool
-
-#include <iostream>
-
-int main()
-{
-    bool shieldsActive = true;
-
-    // Default C++ behavior (prints 1 or 0)
-    std::cout << "Shield status (numeric): " << shieldsActive << "\n";
-
-    // Human-readable behavior using std::boolalpha
-    std::cout << "Shield status (text): " << std::boolalpha << shieldsActive;
-
-    // Standardized Exit Pattern
-    std::cout << "\n\nPress Enter to Exit...";
-    std::cin.ignore();
-    std::cin.get();
-
-    return 0;
-}
-
-// g++ main.cpp -std=c++20 -o our_test.exe
-
-/*
-Shield status (numeric): 1
-Shield status (text): true
-
-Press Enter to Exit...
-*/
-
-//----//
-
-// Dedicated to God the Father
-// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
-// https://github.com/ChristopherTopalian
-// https://github.com/ChristopherAndrewTopalian
-// https://sites.google.com/view/CollegeOfScripting
-```
-
-
-</details>
-
----
-
-<details>
-<summary><b>Section: 0007_string</b></summary>
-
-
-### `main.cpp`
-
-```cpp
-#include <iostream>
-#include <string> // Required to use the std::string data type
-
-int main()
-{
-    // A string holds multiple characters (text) and uses double quotes
-    std::string academyCadet = "Jean-Luc";
-    std::string assignment = "Starfleet Academy";
-
-    std::cout << "Cadet " << academyCadet << " is reporting to " << assignment << ".\n";
-
-    // Standardized Exit Pattern
-    std::cout << "\nPress Enter to Exit...";
-    std::cin.ignore();
-    std::cin.get();
-
-    return 0;
-}
-
-// g++ main.cpp -std=c++20 -o our_test.exe
-
-/*
-Cadet Jean-Luc is reporting to Starfleet Academy.
-
-Press Enter to Exit...
-*/
-
-//----//
-
-// Dedicated to God the Father
-// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
-// https://github.com/ChristopherTopalian
-// https://github.com/ChristopherAndrewTopalian
-// https://sites.google.com/view/CollegeOfScripting
-```
-
-
-</details>
-
----
-
-<details>
-<summary><b>Section: 0008_const</b></summary>
-
-
-### `main.cpp`
-
-```cpp
-#include <iostream>
-
-int main()
-{
-    // The 'const' keyword locks the variable. It can never be changed while the program runs.
-    // It is standard practice to name constants in ALL_CAPS.
-    const double MAXIMUM_WARP = 9.975;
-    const int LIFE_SUPPORT_PIN = 4;
-
-    std::cout << "Life support is wired to hardware pin " << LIFE_SUPPORT_PIN << ".\n";
-    std::cout << "Vessel maximum velocity is locked at Warp " << MAXIMUM_WARP << ".\n";
-
-    // Standardized Exit Pattern
-    std::cout << "\nPress Enter to Exit...";
-    std::cin.ignore();
-    std::cin.get();
-
-    return 0;
-}
-
-// g++ main.cpp -std=c++20 -o our_test.exe
-
-/*
-Life support is wired to hardware pin 4.
-Vessel maximum velocity is locked at Warp 9.975.
-
-Press Enter to Exit...
-*/
-
-//----//
-
-// Dedicated to God the Father
-// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
-// https://github.com/ChristopherTopalian
-// https://github.com/ChristopherAndrewTopalian
-// https://sites.google.com/view/CollegeOfScripting
-```
-
-
-</details>
-
----
-
-<details>
-<summary><b>Section: 0009_vector_list</b></summary>
-
-
-### `main.cpp`
-
-```cpp
-#include <iostream>
-#include <vector>
-#include <string>
-
-int main()
-{
-    // A C++ vector is a dynamic list of items. 
-    std::vector<std::string> crewMembers = {"Captain", "Science Officer", "Engineer"};
-
-    std::cout << "The second member of the crew is the " << crewMembers[1] << ".\n";
-
-    // Standardized Exit Pattern
-    std::cout << "\nPress Enter to Exit...";
-    std::cin.ignore();
-    std::cin.get();
-
-    return 0;
-}
-
-// g++ main.cpp -std=c++20 -o our_test.exe
-
-/*
-The second member of the crew is the Science Officer.
-
-Press Enter to Exit...
-*/
-
-//----//
-
-// Dedicated to God the Father
-// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
-// https://github.com/ChristopherTopalian
-// https://github.com/ChristopherAndrewTopalian
-// https://sites.google.com/view/CollegeOfScripting
-```
-
-
-</details>
-
----
-
-<details>
-<summary><b>Section: 0010_object_flat</b></summary>
-
-
-### `main.cpp`
-
-```cpp
-#include <iostream>
-#include <string>
-
-// We define the blueprint for our object (Struct)
-// This is the C++ equivalent of a simple JavaScript object literal.
-struct Starship 
-{
-    std::string name;
-    std::string classType;
-    int registryNumber;
-    bool shieldsActive;
-};
-
-int main()
-{
-    // We create an instance of the object
-    Starship enterprise = {"Enterprise", "Galaxy", 1701, true};
-
-    // CRITICAL LESSON: We cannot simply write 'std::cout << enterprise;'
-    // We must build the print statement property by property using the "dot" notation!
-
-    std::cout << "--- Tactical Overlay ---\n";
-    std::cout << "Vessel: USS " << enterprise.name << "\n";
-    std::cout << "Class: " << enterprise.classType << " Class\n";
-    std::cout << "Registry: NCC-" << enterprise.registryNumber << "\n";
-
-    // Using a quick ternary operator to print text instead of a 1 or 0 for the boolean
-    std::cout << "Shield Status: " << (enterprise.shieldsActive ? "RAISED" : "LOWERED") << "\n";
-
-    // Standardized Exit Pattern
-    std::cout << "\nPress Enter to Exit...";
-    std::cin.ignore();
-    std::cin.get();
-
-    return 0;
-}
-
-// g++ main.cpp -std=c++20 -o our_test.exe
-
-/*
---- Tactical Overlay ---
-Vessel: USS Enterprise
-Class: Galaxy Class
-Registry: NCC-1701
-Shield Status: RAISED
-
-Press Enter to Exit...
-*/
-
-//----//
-
-// Dedicated to God the Father
-// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
-// https://github.com/ChristopherTopalian
-// https://github.com/ChristopherAndrewTopalian
-// https://sites.google.com/view/CollegeOfScripting
-```
-
-
-</details>
-
----
-
-<details>
-<summary><b>Section: 0001_float</b></summary>
-
-
-### `main.cpp`
-
-```cpp
-#include <iostream>
-
-int main()
-{
-    // A 'float' is a decimal number that takes up exactly 4 bytes of memory.
-    // A 'double' takes up 8 bytes. In hardware and robotics, using a float 
-    // saves precious memory and often processes much faster.
-    
-    // CRITICAL: You must put an 'f' at the end of the number!
-    float sensorCalibration = 47.5f;
-
-    std::cout << "The forward sensor array is calibrated to " << sensorCalibration << " terahertz.\n";
-
-    // Standardized Exit Pattern
-    std::cout << "\nPress Enter to Exit...";
-    std::cin.ignore();
-    std::cin.get();
-
-    return 0;
-}
-
-// g++ main.cpp -std=c++20 -o our_test.exe
-
-/*
-The forward sensor array is calibrated to 47.5 terahertz.
-
-Press Enter to Exit...
-*/
-
-//----//
-
-// Dedicated to God the Father
-// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
-// https://github.com/ChristopherTopalian
-// https://github.com/ChristopherAndrewTopalian
-// https://sites.google.com/view/CollegeOfScripting
-```
-
-
-</details>
-
----
-
-<details>
-<summary><b>Section: 0002_char</b></summary>
-
-
-### `main.cpp`
-
-```cpp
-//char
-
-#include <iostream>
-
-int main()
-{
-    char commandKey = 'X';
-
-    std::cout << "Press the '" << commandKey << "' key to activate the thrusters.";
-
-    // Standardized Exit Pattern
-    std::cout << "\n\nPress Enter to Exit...";
-    std::cin.ignore();
-    std::cin.get();
-
-    return 0;
-}
-
-// g++ main.cpp -std=c++20 -o our_test.exe
-
-/*
-Press the 'X' key to activate the thrusters.
-
-Press Enter to Exit...
-*/
-```
-
-
-</details>
-
----
-
-<details>
-<summary><b>Section: 0003_short</b></summary>
+<summary><b>Section: 003_short</b></summary>
 
 
 ### `main.cpp`
@@ -545,7 +142,7 @@ Press Enter to Exit...
 ---
 
 <details>
-<summary><b>Section: 0004_unsigned_short</b></summary>
+<summary><b>Section: 004_unsigned_short</b></summary>
 
 
 ### `main.cpp`
@@ -579,6 +176,415 @@ int main()
 /*
 The station is maintaining a distance of 45500 kilometers.
 There are currently 60000 active personnel on board.
+
+Press Enter to Exit...
+*/
+
+//----//
+
+// Dedicated to God the Father
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
+// https://github.com/ChristopherTopalian
+// https://github.com/ChristopherAndrewTopalian
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+
+</details>
+
+---
+
+<details>
+<summary><b>Section: 005_bool</b></summary>
+
+
+### `main.cpp`
+
+```cpp
+// bool
+
+// a bool holds exactly one of two values: true or false.
+
+#include <iostream> // gives us std::cout (print to the screen) and std::cin (read from the keyboard)
+
+int main() // every C++ program starts running here
+{
+    // Always give a variable a starting value when you create it.
+    // Reading a variable that was never given a value is undefined behavior,
+    // which means the program can do anything, including something unsafe.
+    // Name a bool like a yes/no question: shieldsActive, isReady, hasKey.
+    bool shieldsActive = true; // a bool named shieldsActive, starting as true
+
+    // By default, std::cout prints a bool as a number: 1 for true, 0 for false.
+    // "\n" moves the cursor to the start of the next line.
+    std::cout << "Shield status (numeric): " << shieldsActive << "\n"; // prints 1
+
+    // std::boolalpha tells std::cout to print a bool as the words true or false.
+    // It is "sticky": it stays on for every bool printed after it on this stream,
+    // until you turn it off with std::noboolalpha.
+    std::cout << "Shield status (text): " << std::boolalpha << shieldsActive; // prints true
+
+    std::cout << "\n\nPress Enter to Exit..."; // "\n\n" leaves one blank line, then prints the prompt
+
+    std::cin.get(); // waits here until the user presses Enter, so the window stays open
+
+    return 0; // 0 tells the operating system the program finished successfully
+}
+
+// g++ main.cpp -o our_test.exe
+
+/*
+Shield status (numeric): 1
+Shield status (text): true
+
+Press Enter to Exit...
+*/
+
+//----//
+
+// Dedicated to God the Father
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
+// https://github.com/ChristopherTopalian
+// https://github.com/ChristopherAndrewTopalian
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+
+</details>
+
+---
+
+<details>
+<summary><b>Section: 006_double</b></summary>
+
+
+### `main.cpp`
+
+```cpp
+// double_variable
+
+#include <iostream>
+
+int main()
+{
+    double batteryVoltage = 12.5;
+
+    std::cout << "The battery voltage is " << batteryVoltage << " volts.";
+
+    std::cout << "\nPress Enter to Exit...";
+    std::cin.get();
+
+    return 0;
+}
+
+// g++ main.cpp -std=c++23 -o our_test.exe
+
+/*
+The battery voltage is 12.5 volts.
+Press Enter to Exit...
+*/
+
+//----//
+
+// Dedicated to God the Father
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
+// https://github.com/ChristopherTopalian
+// https://github.com/ChristopherAndrewTopalian
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+
+</details>
+
+---
+
+<details>
+<summary><b>Section: 007_float</b></summary>
+
+
+### `main.cpp`
+
+```cpp
+#include <iostream>
+
+int main()
+{
+    // A 'float' is a decimal number that takes up exactly 4 bytes of memory.
+    // A 'double' takes up 8 bytes. In hardware and robotics, using a float 
+    // saves precious memory and often processes much faster.
+    
+    // CRITICAL: You must put an 'f' at the end of the number!
+    float sensorCalibration = 47.5f;
+
+    std::cout << "The forward sensor array is calibrated to " << sensorCalibration << " terahertz.\n";
+
+    // Standardized Exit Pattern
+    std::cout << "\nPress Enter to Exit...";
+    std::cin.ignore();
+    std::cin.get();
+
+    return 0;
+}
+
+// g++ main.cpp -std=c++20 -o our_test.exe
+
+/*
+The forward sensor array is calibrated to 47.5 terahertz.
+
+Press Enter to Exit...
+*/
+
+//----//
+
+// Dedicated to God the Father
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
+// https://github.com/ChristopherTopalian
+// https://github.com/ChristopherAndrewTopalian
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+
+</details>
+
+---
+
+<details>
+<summary><b>Section: 008_char</b></summary>
+
+
+### `main.cpp`
+
+```cpp
+//char
+
+#include <iostream>
+
+int main()
+{
+    char commandKey = 'X';
+
+    std::cout << "Press the '" << commandKey << "' key to activate the thrusters.";
+
+    // Standardized Exit Pattern
+    std::cout << "\n\nPress Enter to Exit...";
+    std::cin.ignore();
+    std::cin.get();
+
+    return 0;
+}
+
+// g++ main.cpp -std=c++20 -o our_test.exe
+
+/*
+Press the 'X' key to activate the thrusters.
+
+Press Enter to Exit...
+*/
+```
+
+
+</details>
+
+---
+
+<details>
+<summary><b>Section: 009_string</b></summary>
+
+
+### `main.cpp`
+
+```cpp
+#include <iostream>
+#include <string> // Required to use the std::string data type
+
+int main()
+{
+    // A string holds multiple characters (text) and uses double quotes
+    std::string academyCadet = "Jean-Luc";
+    std::string assignment = "Starfleet Academy";
+
+    std::cout << "Cadet " << academyCadet << " is reporting to " << assignment << ".\n";
+
+    // Standardized Exit Pattern
+    std::cout << "\nPress Enter to Exit...";
+    std::cin.ignore();
+    std::cin.get();
+
+    return 0;
+}
+
+// g++ main.cpp -std=c++20 -o our_test.exe
+
+/*
+Cadet Jean-Luc is reporting to Starfleet Academy.
+
+Press Enter to Exit...
+*/
+
+//----//
+
+// Dedicated to God the Father
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
+// https://github.com/ChristopherTopalian
+// https://github.com/ChristopherAndrewTopalian
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+
+</details>
+
+---
+
+<details>
+<summary><b>Section: 010_const</b></summary>
+
+
+### `main.cpp`
+
+```cpp
+#include <iostream>
+
+int main()
+{
+    // The 'const' keyword locks the variable. It can never be changed while the program runs.
+    // It is standard practice to name constants in ALL_CAPS.
+    const double MAXIMUM_WARP = 9.975;
+    const int LIFE_SUPPORT_PIN = 4;
+
+    std::cout << "Life support is wired to hardware pin " << LIFE_SUPPORT_PIN << ".\n";
+    std::cout << "Vessel maximum velocity is locked at Warp " << MAXIMUM_WARP << ".\n";
+
+    // Standardized Exit Pattern
+    std::cout << "\nPress Enter to Exit...";
+    std::cin.ignore();
+    std::cin.get();
+
+    return 0;
+}
+
+// g++ main.cpp -std=c++20 -o our_test.exe
+
+/*
+Life support is wired to hardware pin 4.
+Vessel maximum velocity is locked at Warp 9.975.
+
+Press Enter to Exit...
+*/
+
+//----//
+
+// Dedicated to God the Father
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
+// https://github.com/ChristopherTopalian
+// https://github.com/ChristopherAndrewTopalian
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+
+</details>
+
+---
+
+<details>
+<summary><b>Section: 011_vector_list</b></summary>
+
+
+### `main.cpp`
+
+```cpp
+#include <iostream>
+#include <vector>
+#include <string>
+
+int main()
+{
+    // A C++ vector is a dynamic list of items. 
+    std::vector<std::string> crewMembers = {"Captain", "Science Officer", "Engineer"};
+
+    std::cout << "The second member of the crew is the " << crewMembers[1] << ".\n";
+
+    // Standardized Exit Pattern
+    std::cout << "\nPress Enter to Exit...";
+    std::cin.ignore();
+    std::cin.get();
+
+    return 0;
+}
+
+// g++ main.cpp -std=c++20 -o our_test.exe
+
+/*
+The second member of the crew is the Science Officer.
+
+Press Enter to Exit...
+*/
+
+//----//
+
+// Dedicated to God the Father
+// All Rights Reserved Christopher Andrew Topalian Copyright 2000-2026
+// https://github.com/ChristopherTopalian
+// https://github.com/ChristopherAndrewTopalian
+// https://sites.google.com/view/CollegeOfScripting
+```
+
+
+</details>
+
+---
+
+<details>
+<summary><b>Section: 012_object_flat</b></summary>
+
+
+### `main.cpp`
+
+```cpp
+#include <iostream>
+#include <string>
+
+// We define the blueprint for our object (Struct)
+// This is the C++ equivalent of a simple JavaScript object literal.
+struct Starship 
+{
+    std::string name;
+    std::string classType;
+    int registryNumber;
+    bool shieldsActive;
+};
+
+int main()
+{
+    // We create an instance of the object
+    Starship enterprise = {"Enterprise", "Galaxy", 1701, true};
+
+    // CRITICAL LESSON: We cannot simply write 'std::cout << enterprise;'
+    // We must build the print statement property by property using the "dot" notation!
+
+    std::cout << "--- Tactical Overlay ---\n";
+    std::cout << "Vessel: USS " << enterprise.name << "\n";
+    std::cout << "Class: " << enterprise.classType << " Class\n";
+    std::cout << "Registry: NCC-" << enterprise.registryNumber << "\n";
+
+    // Using a quick ternary operator to print text instead of a 1 or 0 for the boolean
+    std::cout << "Shield Status: " << (enterprise.shieldsActive ? "RAISED" : "LOWERED") << "\n";
+
+    // Standardized Exit Pattern
+    std::cout << "\nPress Enter to Exit...";
+    std::cin.ignore();
+    std::cin.get();
+
+    return 0;
+}
+
+// g++ main.cpp -std=c++20 -o our_test.exe
+
+/*
+--- Tactical Overlay ---
+Vessel: USS Enterprise
+Class: Galaxy Class
+Registry: NCC-1701
+Shield Status: RAISED
 
 Press Enter to Exit...
 */
